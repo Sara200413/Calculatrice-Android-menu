@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Calculatrice with menu</string>
+    <string name="delet">Delet</string>
+    <string name="MenuStandard">Standard</string>
+    <string name="MenuTemp">température</string>
+    <string name="MenuScience">Scientiphique</string>
+
+</resources>
